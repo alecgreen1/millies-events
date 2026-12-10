@@ -10,28 +10,6 @@
       "board": true
     },
     {
-      "id": "christmas-open-house-2026-11-07",
-      "title": "christmas open house",
-      "label": "sat nov 7 · 8am",
-      "start": "2026-10-31",
-      "end": "2026-11-07",
-      "board": true,
-      "banner": {
-        "tag": "christmas open house",
-        "title": "Millie’s Christmas Open House",
-        "when": "Sat Nov 7 · starting at 8 AM",
-        "sub": "The shop dressed for the season with Christmas decor, treasures and gifts, plus local makers, coffee and baked goods."
-      }
-    },
-    {
-      "id": "closed-2026-11-04",
-      "title": "closed for christmas setup",
-      "label": "closed wed nov 4 + thu nov 5",
-      "start": "2026-11-03",
-      "end": "2026-11-05",
-      "board": true
-    },
-    {
       "id": "extended-hours-2026-11-14",
       "title": "extended saturday hours",
       "label": "sat nov 14 · 8am–5pm",
@@ -53,6 +31,36 @@
       "label": "closed nov 25 – nov 28 · back wed dec 2",
       "start": "2026-11-19",
       "end": "2026-11-28",
+      "board": true
+    },
+    {
+      "id": "letters-and-lattes-2026-12-12",
+      "title": "letters & lattes",
+      "label": "sat dec 12 · 8am-1pm",
+      "start": "2026-12-05",
+      "end": "2026-12-12",
+      "board": true,
+      "banner": {
+        "tag": "letters & lattes",
+        "title": "Letters & Lattes at Millie’s",
+        "when": "Sat Dec 12 · 8 AM-1 PM",
+        "sub": "Kids write letters to Santa, coffee and hot cocoa from Emerald Cup, Christmas mini photo sessions 9 AM-1 PM ($20, DM Moments Captured Photography to reserve), plus Home Run Harvest and Andy Warholik Woodworking."
+      }
+    },
+    {
+      "id": "extra-day-2026-12-15",
+      "title": "extra shopping day",
+      "label": "tue dec 15 · 10am-5pm",
+      "start": "2026-12-08",
+      "end": "2026-12-15",
+      "board": true
+    },
+    {
+      "id": "last-day-2026-12-22",
+      "title": "last day open for the season",
+      "label": "tue dec 22 · back may 2027",
+      "start": "2026-12-15",
+      "end": "2026-12-22",
       "board": true
     }
   ]
