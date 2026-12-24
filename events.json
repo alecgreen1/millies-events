@@ -10,22 +10,6 @@
       "board": true
     },
     {
-      "id": "extended-hours-2026-11-14",
-      "title": "extended saturday hours",
-      "label": "sat nov 14 · 8am–5pm",
-      "start": "2026-11-13",
-      "end": "2026-11-14",
-      "board": true
-    },
-    {
-      "id": "saturday-coffee-2026-11-21",
-      "title": "saturday coffee & shopping",
-      "label": "sat nov 21 · 8am–5pm",
-      "start": "2026-11-18",
-      "end": "2026-11-21",
-      "board": true
-    },
-    {
       "id": "closed-thanksgiving-2026",
       "title": "closed for thanksgiving",
       "label": "closed nov 25 – nov 28 · back wed dec 2",
